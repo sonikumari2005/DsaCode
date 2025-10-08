@@ -1,0 +1,20 @@
+import java.util.Arrays;
+
+public class InsertElement {
+    public static void main(String[] args) {
+        int[] arr = {10,20,30,40,50,60,70,80,90,100};
+        int idx = 5, ele = 99;
+
+        int[] newArr = new int[arr.length + 1];
+
+        for (int i = 0, j = 0; i < newArr.length; i++) {
+            if (i == idx) {
+                newArr[i] = ele;   // insert element at index
+            } else {
+                newArr[i] = arr[j++];
+            }
+        }
+
+        System.out.println("After insertion: " + Arrays.toString(newArr));
+    }
+}
